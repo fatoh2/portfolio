@@ -700,11 +700,11 @@ export const projects: PortfolioProject[] = [
       ),
       tx("Download Android tester build (APK)", "تحميل نسخة الاختبار لأندرويد (APK)", "הורדת גרסת בדיקה לאנדרואיד (APK)"),
     ), apkLink(
-      "/downloads/Wind-up-Toys-Lab-0.1.0-rough-1-13-tester.apk",
+      "/downloads/Wind-up-Toys-Lab-0.1.0-rough-1-26-tester.apk",
       tx(
-        "A separate tester app that installs beside the game and leaves its progress alone: 33 levels, 12 hard ones on today's rules and six new pieces, with a one-tap rating after each. Debug-signed, not a Play Store release. Android will ask you to allow installs from your browser.",
-        "تطبيق اختبار منفصل يُثبَّت بجانب اللعبة ولا يمس تقدّمها: 33 مرحلة، منها 12 مرحلة صعبة بالقواعد الحالية وست قطع جديدة، مع تقييم بنقرة واحدة بعد كل مرحلة. موقّع بمفتاح تطوير وليس إصدارًا على Google Play. سيطلب أندرويد السماح بالتثبيت من المتصفح.",
-        "אפליקציית בדיקה נפרדת שמותקנת לצד המשחק ולא נוגעת בהתקדמות שלו: 33 שלבים, 12 שלבים קשים בחוקים הנוכחיים ושישה רכיבים חדשים, עם דירוג בהקשה אחת אחרי כל שלב. בחתימת פיתוח, לא גרסה בחנות Play. אנדרואיד יבקש לאשר התקנה מהדפדפן.",
+        "A separate tester app that installs beside the game and leaves its progress alone: 51 levels, 18 of them new with single-use and facing places, and a one-tap rating after each. Install it over the earlier Lab app without uninstalling that first, so your progress and ratings stay. Debug-signed, not a Play Store release. Android will ask you to allow installs from your browser.",
+        "تطبيق اختبار منفصل يُثبَّت بجانب اللعبة ولا يمس تقدّمها: 51 مرحلة، منها 18 مرحلة جديدة بأماكن تُستعمل مرة واحدة وأماكن لها اتجاه، مع تقييم بنقرة واحدة بعد كل مرحلة. ثبّته فوق تطبيق Lab السابق دون حذفه أولًا، حتى لا يضيع تقدّمك وتقييماتك. موقّع بمفتاح تطوير وليس إصدارًا على Google Play. سيطلب أندرويد السماح بالتثبيت من المتصفح.",
+        "אפליקציית בדיקה נפרדת שמותקנת לצד המשחק ולא נוגעת בהתקדמות שלו: 51 שלבים, 18 מהם חדשים עם מקומות לשימוש חד-פעמי ומקומות עם כיוון, עם דירוג בהקשה אחת אחרי כל שלב. התקינו אותה מעל אפליקציית Lab הקודמת בלי להסיר אותה קודם, כדי שההתקדמות והדירוגים יישמרו. בחתימת פיתוח, לא גרסה בחנות Play. אנדרואיד יבקש לאשר התקנה מהדפדפן.",
       ),
       tx("Download the Lab tester app (APK)", "تحميل تطبيق الاختبار Lab لأندرويد (APK)", "הורדת אפליקציית הבדיקה Lab לאנדרואיד (APK)"),
     )],
