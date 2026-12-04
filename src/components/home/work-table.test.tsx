@@ -80,7 +80,7 @@ describe("the work table", () => {
     expect(work().getAttribute("data-deal")).toBe("down");
     act(() => observed!([{ isIntersecting: true }]));
     expect(work().hasAttribute("data-deal")).toBe(false);
-    expect(animate).toHaveBeenCalledTimes(12);
+    expect(animate).toHaveBeenCalledTimes(11);
   });
 
   it.each([

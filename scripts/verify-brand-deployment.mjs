@@ -28,7 +28,7 @@ function checkHome(document, route, language) {
     assert.ok(document.getElementById(id), `Missing #${id}: ${route}`);
   }
   assert.ok(document.querySelector("form.brief-form"), `Missing contact form: ${route}`);
-  assert.equal(document.querySelectorAll("article[data-slug]").length, 12, `Expected twelve cards: ${route}`);
+  assert.equal(document.querySelectorAll("article[data-slug]").length, 11, `Expected eleven cards: ${route}`);
   const headings = document.querySelectorAll("h1");
   assert.equal(headings.length, 1, `Expected one h1: ${route}`);
   assert.equal(headings[0].textContent.trim(), headlines[language], `Wrong h1: ${route}`);

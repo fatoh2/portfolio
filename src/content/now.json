@@ -30,11 +30,6 @@
     "phase": "Live"
   },
   {
-    "slug": "camp-and-hike",
-    "updated": "2026-09-22",
-    "phase": "Site feature-complete"
-  },
-  {
     "slug": "seeker-radar",
     "updated": "2026-09-03",
     "phase": "Live at seeker-radar.app"

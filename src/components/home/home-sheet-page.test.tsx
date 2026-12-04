@@ -83,10 +83,10 @@ describe("the rebuilt homepage loses nothing the old one had", () => {
     expect(after.querySelectorAll(".fold-actions a")).toHaveLength(2);
   });
 
-  it.each(locales)("renders twelve cards with title links, SOLitaire's three APKs and every answer in %s", (locale) => {
+  it.each(locales)("renders eleven cards with title links, SOLitaire's three APKs and every answer in %s", (locale) => {
     const after = page(locale);
     const cards = [...after.querySelectorAll("article[data-slug]")];
-    expect(cards).toHaveLength(12);
+    expect(cards).toHaveLength(11);
     for (const card of cards) expect(card.querySelector(".home-card-title a[href][data-sheet]"), card.getAttribute("data-slug")!).not.toBeNull();
     expect([...after.querySelectorAll('[data-slug="solitaire"] a[download]')].map((a) => a.getAttribute("href"))).toEqual([
       "/downloads/SOLitaire.apk",

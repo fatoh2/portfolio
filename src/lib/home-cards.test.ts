@@ -40,11 +40,11 @@ describe("homepage cards", () => {
 
   it("uses phone captures for the card picture, and no still where there is no desktop capture", () => {
     const bySlug = Object.fromEntries(cards.map((card) => [card.slug, card]));
-    for (const slug of ["camp-and-hike", "lulu-tokki", "nedaa-lifestyle"]) {
+    for (const slug of ["go-to-nature", "lulu-tokki", "nedaa-lifestyle"]) {
       expect(bySlug[slug].phone.height, slug).toBeGreaterThan(bySlug[slug].phone.width);
     }
     expect(bySlug["nedaa-lifestyle"].still).toBeNull();
-    expect(bySlug["camp-and-hike"].still?.width).toBeGreaterThan(bySlug["camp-and-hike"].still!.height);
+    expect(bySlug["go-to-nature"].still?.width).toBeGreaterThan(bySlug["go-to-nature"].still!.height);
   });
 
   it("points Nuqta Kids's English site link at /en, as today", () => {

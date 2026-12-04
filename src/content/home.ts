@@ -50,7 +50,7 @@ export const whatsappPrefill: LocalizedText = tx(
   "היי פתאללה, אשמח לדבר על פרויקט.",
 );
 
-/** Display order of the twelve cards: today's featured order, then the rest in portfolio.ts order, Nuqta Kids last. */
+/** Display order of the eleven cards: today's featured order, then the rest in portfolio.ts order, Nuqta Kids last. */
 export const cardOrder = [
   "elsewhereco",
   "whatsapp-ai-sales-agent",
@@ -58,7 +58,6 @@ export const cardOrder = [
   "solitaire",
   "little-keepsakes",
   "seeker-radar",
-  "camp-and-hike",
   "nedaa-lifestyle",
   "darbak",
   "go-to-nature",
@@ -68,7 +67,6 @@ export const cardOrder = [
 
 /** Each project's names in Latin, Arabic and Hebrew script. Bare channel names (WhatsApp, Telegram) are never aliases. */
 export const aliases: Record<string, Record<Locale, string[]>> = {
-  "camp-and-hike": { en: ["camp & hike", "camp and hike"], ar: ["كامب اند هايك"], he: ["קמפ אנד הייק"] },
   "whatsapp-ai-sales-agent": {
     en: ["sales agent", "whatsapp agent", "whatsapp sales agent"],
     ar: ["وكيل المبيعات", "وكيل واتساب"],

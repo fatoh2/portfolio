@@ -1,6 +1,6 @@
 /**
- * The twelve homepage cards, built on the server from the content files (design step 1.3).
- * One shape for the eleven projects and Nuqta Kids (`focusQuest`), which has no case page and carries builds
+ * The eleven homepage cards, built on the server from the content files (design step 1.3).
+ * One shape for the ten projects and Nuqta Kids (`focusQuest`), which has no case page and carries builds
  * and a website instead of links.
  */
 import { cardOrder } from "@/content/home";
