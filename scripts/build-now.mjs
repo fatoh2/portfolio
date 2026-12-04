@@ -15,7 +15,6 @@ const folders = {
   "seeker-radar": "seeker-launch-radar",
   elsewhereco: "elsewhereco",
   "go-to-nature": "go-to-nature",
-  "camp-and-hike": "camp-and-hike",
   "whatsapp-ai-sales-agent": "nazareth-whatsapp-sales-agent",
 };
 

@@ -43,7 +43,7 @@ describe("customer-first portfolio content", () => {
     const slugs = projects.map((project) => project.slug);
     expect(new Set(slugs).size).toBe(slugs.length);
     expect(getProjectParams()).toHaveLength(projects.length * locales.length);
-    expect(getProject("camp-and-hike")?.status).toBe("live-product");
+    expect(getProject("go-to-nature")?.status).toBe("live-product");
     expect(getProject("missing")).toBeUndefined();
   });
 
@@ -94,7 +94,6 @@ describe("customer-first portfolio content", () => {
   it("leads the commercial work with ElsewhereCo", () => {
     expect(getProject("elsewhereco")?.featured).toBe(true);
     expect(getProject("go-to-nature")?.featured).toBe(false);
-    expect(getProject("camp-and-hike")?.featured).toBe(false);
   });
 
   it("leads SOLitaire with the live suit hero and keeps the redesign captures current", () => {

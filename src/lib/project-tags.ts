@@ -8,7 +8,7 @@ const rules: Record<WorkTag, RegExp> = {
   telegram: /telegram/i,
   ai: /\b(?:llm|claude|ai drafting|openai|agent)\b/i,
   mobile: /\b(?:expo|react native|flutter|capacitor|android|ios)\b/i,
-  web: /\b(?:next\.js|react|vite|pwa)\b/i,
+  web: /\b(?:next\.js|react|vite|pwa|html)\b/i,
 };
 
 /** Tags derived from a project's declared stack and category; nothing is hand-assigned. */
