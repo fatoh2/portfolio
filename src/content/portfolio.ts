@@ -40,6 +40,8 @@ export type ProjectMedia = {
   alt: LocalizedText;
   caption: LocalizedText;
   fit?: "cover" | "contain";
+  /** A film that plays over `src`, which is then its poster frame. Gallery only, never media[0]. */
+  video?: string;
   /** A live page shown over the still once it loads; width and height are the size the still was captured at. */
   embed?: { src: string; width: number; height: number; label?: LocalizedText };
 };
@@ -676,6 +678,7 @@ export const projects: PortfolioProject[] = [
     ],
     links: [liveLink("https://elsewhereco.vercel.app/")],
     featured: true,
+      { src: "/work/elsewhereco/logo-film-poster.jpg", video: "/work/elsewhereco/logo-film.mp4", width: 720, height: 1280, alt: tx("ElsewhereCo logo film: two hikers walk across watercolour mountains and become the logo", "فيلم شعار مكان آخر: متسلّقان يمشيان عبر جبال مرسومة بالألوان المائية ويصيران الشعار", "סרט הלוגו של ElsewhereCo: שני מטיילים הולכים בין הרים בצבעי מים והופכים ללוגו"), caption: tx("Logo film, 26 seconds, with sound", "فيلم الشعار، 26 ثانية، مع صوت", "סרט הלוגו, 26 שניות, עם סאונד"), fit: "contain" },
     customerPath: "business",
   },
   {

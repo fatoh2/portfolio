@@ -94,7 +94,7 @@ export function BrandPortal({ locale }: { locale: Locale }) {
             fill="#0b0b0b"
             mask={`url(#portal-counter-${locale})`}
           />
-          <g fill="#c8ff34" data-portal-mark>
+          <g fill="#aec14c" data-portal-mark>
             <path fillRule="evenodd" d={monogramPath} />
             <circle cx="739" cy="246" r="33" />
           </g>

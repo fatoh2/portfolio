@@ -78,7 +78,8 @@ export const aliases: Record<string, Record<Locale, string[]>> = {
   "seeker-radar": { en: ["seeker radar"], ar: ["سيكر رادار"], he: ["סיקר ראדאר"] },
   "little-keepsakes": { en: ["little keepsakes", "keepsakes"], ar: ["ليتل كيبسيكس"], he: ["ליטל קיפסייקס"] },
   solitaire: { en: ["solitaire"], ar: ["سوليتير"], he: ["סוליטר"] },
-  elsewhereco: { en: ["elsewhereco", "elsewhere"], ar: ["إلسويركو", "إلسوير"], he: ["אלסוור"] },
+  // Its Arabic name is مكان آخر since 2026-12; the transliteration still finds it.
+  elsewhereco: { en: ["elsewhereco", "elsewhere"], ar: ["مكان آخر", "إلسويركو", "إلسوير"], he: ["אלסוור"] },
   "go-to-nature": { en: ["go to nature"], ar: ["غو تو نيتشر", "جو تو نيتشر"], he: ["גו טו נייצ'ר"] },
   "lulu-tokki": { en: ["lulu tokki", "lulu"], ar: ["لولو توكي", "لولو"], he: ["לולו טוקי", "לולו"] },
   // The app was called Saqroon until 2026-11; the old name still finds it.

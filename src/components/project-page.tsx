@@ -160,6 +160,19 @@ export function ProjectPage({
           <section className="project-gallery">
             {project.media.slice(1).map((media) => (
               <figure key={media.src} className={media.height > media.width ? "project-gallery-phone" : "project-gallery-desktop"}>
+                {media.video ? (
+                  <video
+                    src={media.video}
+                    poster={media.src}
+                    width={media.width}
+                    height={media.height}
+                    controls
+                    playsInline
+                    preload="none"
+                    aria-label={t(media.alt, locale)}
+                    className="contain"
+                  />
+                ) : (
                 <MediaWithEmbed media={media} locale={locale}>
                   <Image
                     src={media.src}
@@ -170,6 +183,7 @@ export function ProjectPage({
                     className="contain"
                   />
                 </MediaWithEmbed>
+                )}
                 <figcaption>{t(media.caption, locale)}</figcaption>
               </figure>
             ))}
