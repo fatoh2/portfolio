@@ -11,16 +11,16 @@ export function PortalScene() {
     <div className="portal-media portal-scene-stage" data-portal-media>
       <div className="scene-glow" aria-hidden="true" data-portal-depth="0" />
       <svg className="scene-orbit" viewBox="0 0 1600 900" aria-hidden="true" data-portal-depth="0.4">
-        <ellipse cx="800" cy="470" rx="720" ry="300" fill="none" stroke="#c8ff34" strokeWidth="2" />
-        <circle cx="1348" cy="300" r="6" fill="#c8ff34" />
-        <circle cx="236" cy="612" r="6" fill="#c8ff34" />
+        <ellipse cx="800" cy="470" rx="720" ry="300" fill="none" stroke="#aec14c" strokeWidth="2" />
+        <circle cx="1348" cy="300" r="6" fill="#aec14c" />
+        <circle cx="236" cy="612" r="6" fill="#aec14c" />
       </svg>
       {/* The same orbit for a portrait stage: tall, tilted with the fan of phones, shown under 760px. */}
       <svg className="scene-orbit scene-orbit-portrait" viewBox="0 0 900 1600" aria-hidden="true" data-portal-depth="0.4">
         <g transform="rotate(-24 450 760)">
-          <ellipse cx="450" cy="760" rx="620" ry="330" fill="none" stroke="#c8ff34" strokeWidth="3" />
-          <circle cx="1010" cy="620" r="9" fill="#c8ff34" />
-          <circle cx="-80" cy="920" r="9" fill="#c8ff34" />
+          <ellipse cx="450" cy="760" rx="620" ry="330" fill="none" stroke="#aec14c" strokeWidth="3" />
+          <circle cx="1010" cy="620" r="9" fill="#aec14c" />
+          <circle cx="-80" cy="920" r="9" fill="#aec14c" />
         </g>
       </svg>
       <div className="scene-device scene-laptop" data-portal-depth="1">

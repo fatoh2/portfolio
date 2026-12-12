@@ -4,7 +4,8 @@
   --ink: #0b0b0b;
   --paper: #f2efe8;
   --paper-strong: #ffffff;
-  --acid: #c8ff34;
+  /* olive since 2026-12-11 (was lime #c8ff34, which visitors found too bright); the name stays to keep the diff small */
+  --acid: #aec14c;
   --orange: #ff6238;
   --cobalt: #1947e5;
   --cobalt-dark: #1238b9;
@@ -68,6 +69,8 @@ img {
 :focus-visible {
   outline: 3px solid var(--acid);
   outline-offset: 3px;
+  /* an ink band inside the olive ring, so focus shows on paper as well as on ink (olive on paper is under 3:1) */
+  box-shadow: 0 0 0 3px var(--ink);
 }
 
 .site-shell {
@@ -1557,7 +1560,7 @@ html[dir="rtl"] .project-hero-copy {
   max-width: 840px;
 }
 
-.project-gallery img.contain {
+.project-gallery :is(img, video).contain {
   display: block;
   width: 100%;
   height: auto;
