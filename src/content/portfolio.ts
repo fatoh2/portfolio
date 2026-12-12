@@ -675,10 +675,10 @@ export const projects: PortfolioProject[] = [
     media: [
       { src: "/work/elsewhereco/desktop.webp", width: 2880, height: 1800, alt: tx("ElsewhereCo Arabic expedition homepage on desktop", "الصفحة العربية لرحلات ElsewhereCo على الحاسوب", "דף המסעות בערבית של ElsewhereCo במחשב"), caption: tx("Public Arabic homepage, desktop", "الصفحة العربية العامة على الحاسوب", "דף הבית הציבורי בערבית, מחשב") },
       { src: "/work/elsewhereco/mobile.webp", width: 780, height: 1688, alt: tx("ElsewhereCo Arabic expedition homepage on a phone", "الصفحة العربية لرحلات ElsewhereCo على الهاتف", "דף המסעות בערבית של ElsewhereCo בטלפון"), caption: tx("Public Arabic homepage, phone", "الصفحة العربية العامة على الهاتف", "דף הבית הציבורי בערבית, טלפון"), fit: "contain" },
+      { src: "/work/elsewhereco/logo-film-poster.jpg", video: "/work/elsewhereco/logo-film.mp4", width: 720, height: 1280, alt: tx("ElsewhereCo logo film: two hikers walk across watercolour mountains and become the logo", "فيلم شعار مكان آخر: متسلّقان يمشيان عبر جبال مرسومة بالألوان المائية ويصيران الشعار", "סרט הלוגו של ElsewhereCo: שני מטיילים הולכים בין הרים בצבעי מים והופכים ללוגו"), caption: tx("Logo film, 26 seconds, with sound", "فيلم الشعار، 26 ثانية، مع صوت", "סרט הלוגו, 26 שניות, עם סאונד"), fit: "contain" },
     ],
     links: [liveLink("https://elsewhereco.vercel.app/")],
     featured: true,
-      { src: "/work/elsewhereco/logo-film-poster.jpg", video: "/work/elsewhereco/logo-film.mp4", width: 720, height: 1280, alt: tx("ElsewhereCo logo film: two hikers walk across watercolour mountains and become the logo", "فيلم شعار مكان آخر: متسلّقان يمشيان عبر جبال مرسومة بالألوان المائية ويصيران الشعار", "סרט הלוגו של ElsewhereCo: שני מטיילים הולכים בין הרים בצבעי מים והופכים ללוגו"), caption: tx("Logo film, 26 seconds, with sound", "فيلم الشعار، 26 ثانية، مع صوت", "סרט הלוגו, 26 שניות, עם סאונד"), fit: "contain" },
     customerPath: "business",
   },
   {
