@@ -360,7 +360,7 @@ export const projects: PortfolioProject[] = [
     ],
     nextStep: tx("The first real form submission and the first verified hire; a legal entity and a lawyer before public launch.", "أول تقديم حقيقي وأول توظيف موثّق؛ كيان قانوني ومحامٍ قبل الإطلاق العام.", "ההגשה האמיתית הראשונה והגיוס המאומת הראשון; ישות משפטית ועורך דין לפני השקה ציבורית."),
     media: [
-      { src: "/work/bab/desktop.webp", width: 2880, height: 1800, fit: "contain", alt: tx("Bab's Arabic front door on desktop: a door to your first hi-tech job, with a demo role card and a referral request", "واجهة باب العربية على الحاسوب: باب إلى عملك الأول في الهايتك، مع بطاقة وظيفة تجريبية وطلب إحالة", "דף הכניסה של באב בערבית במחשב: דלת לעבודה הראשונה בהייטק, עם כרטיס משרה לדוגמה ובקשת המלצה"), caption: tx("Front door, tester deployment, demo content", "الواجهة الأمامية، نسخة المختبرين، محتوى تجريبي", "דלת הכניסה, פריסת בודקים, תוכן לדוגמה") },
+      { src: "/work/bab/desktop.webp", width: 2880, height: 1800, fit: "contain", alt: tx("Bab's Arabic front door on desktop: a door to your first hi-tech job, with sample CV lines that each show the fact they rest on", "واجهة باب العربية على الحاسوب: باب إلى عملك الأول في الهايتك، مع جمل سيرة ذاتية تجريبية تُظهر كل منها المعلومة التي بُنيت عليها", "דף הכניסה של באב בערבית במחשב: דלת לעבודה הראשונה בהייטק, עם שורות קורות חיים לדוגמה שכל אחת מראה על איזה מידע היא נשענת"), caption: tx("Front door, tester deployment, demo content", "الواجهة الأمامية، نسخة المختبرين، محتوى تجريبي", "דלת הכניסה, פריסת בודקים, תוכן לדוגמה") },
       { src: "/work/bab/mobile.webp", width: 780, height: 1688, alt: tx("Bab's Arabic front door on a phone", "واجهة باب العربية على الهاتف", "דף הכניסה של באב בערבית בטלפון"), caption: tx("Front door on a phone", "الواجهة على الهاتف", "דלת הכניסה בטלפון"), fit: "contain" },
     ],
     links: [],
@@ -383,8 +383,8 @@ export const projects: PortfolioProject[] = [
     ),
     audience: tx("A boutique fitness studio, its members and its trainer", "استوديو لياقة صغير، وعضواته، ومدرّبته", "סטודיו כושר בוטיק, המתאמנות שלו והמאמנת"),
     role: tx("Product design, mobile engineering and the WordPress integration", "تصميم المنتج وتطوير الموبايل والتكامل مع WordPress", "עיצוב מוצר, פיתוח מובייל והאינטגרציה עם WordPress"),
-    status: "in-development",
-    statusNote: tx("Client app; iOS in App Store review, Android build below, plugin live on the studio's site", "تطبيق لعميل؛ iOS قيد مراجعة App Store، ونسخة أندرويد أدناه، والإضافة تعمل على موقع الاستوديو", "אפליקציה ללקוח; iOS בבדיקת App Store, גרסת אנדרואיד למטה, התוסף פעיל באתר הסטודיו"),
+    status: "live-product",
+    statusNote: tx("Client app; live on the App Store and Google Play in Israel, plugin live on the studio's site", "تطبيق لعميل؛ متاح على App Store وGoogle Play في إسرائيل، والإضافة تعمل على موقع الاستوديو", "אפליקציה ללקוח; זמינה ב-App Store וב-Google Play בישראל, התוסף פעיל באתר הסטודיו"),
     capabilities: [
       tx("Members: weekly schedule, booking and cancelling, packages and sessions left, Arabic-first with English.", "العضوات: جدول أسبوعي، وحجز وإلغاء، وباقات وحصص متبقية، بالعربية أولاً مع الإنجليزية.", "מתאמנות: לוח שבועי, הזמנה וביטול, חבילות ומפגשים שנותרו, ערבית תחילה עם אנגלית."),
       tx("Back office in the app: approvals, attendance, payments and refunds, schedule, reports, admins and account deletion.", "إدارة من داخل التطبيق: موافقات، وحضور، ومدفوعات واستردادات، وجدول، وتقارير، ومديرون، وحذف الحساب.", "משרד אחורי באפליקציה: אישורים, נוכחות, תשלומים והחזרים, לוח, דוחות, מנהלים ומחיקת חשבון."),
@@ -409,6 +409,8 @@ export const projects: PortfolioProject[] = [
       { src: "/work/nedaa-lifestyle/admin-classes.webp", width: 780, height: 1688, alt: tx("Today's roster for the trainer with attendees and a booking waiting for approval", "قائمة حصص اليوم للمدرّبة مع الحاضرات وحجز بانتظار الموافقة", "רשימת השיעורים של היום למאמנת עם המשתתפות והזמנה שממתינה לאישור"), caption: tx("Roster, demo data", "قائمة الحصص، بيانات تجريبية", "רשימת שיעורים, נתוני דוגמה"), fit: "contain" },
     ],
     links: [
+      { label: tx("App Store", "App Store", "App Store"), href: "https://apps.apple.com/il/app/nedaa-lifestyle/id6822800202", kind: "live" },
+      { label: tx("Google Play", "Google Play", "Google Play"), href: "https://play.google.com/store/apps/details?id=com.nedaalifestyle.app&gl=IL", kind: "live" },
       apkLink(
         "/downloads/Nedaa-Lifestyle.apk",
         tx(
@@ -680,7 +682,7 @@ export const projects: PortfolioProject[] = [
       { src: "/work/elsewhereco/mobile.webp", width: 780, height: 1688, alt: tx("ElsewhereCo Arabic expedition homepage on a phone", "الصفحة العربية لرحلات ElsewhereCo على الهاتف", "דף המסעות בערבית של ElsewhereCo בטלפון"), caption: tx("Public Arabic homepage, phone", "الصفحة العربية العامة على الهاتف", "דף הבית הציבורי בערבית, טלפון"), fit: "contain" },
       { src: "/work/elsewhereco/logo-film-poster.jpg", video: "/work/elsewhereco/logo-film.mp4", width: 720, height: 1280, alt: tx("ElsewhereCo logo film: two hikers walk across watercolour mountains and become the logo", "فيلم شعار مكان آخر: متسلّقان يمشيان عبر جبال مرسومة بالألوان المائية ويصيران الشعار", "סרט הלוגו של ElsewhereCo: שני מטיילים הולכים בין הרים בצבעי מים והופכים ללוגו"), caption: tx("Logo film, 26 seconds, with sound", "فيلم الشعار، 26 ثانية، مع صوت", "סרט הלוגו, 26 שניות, עם סאונד"), fit: "contain" },
     ],
-    links: [liveLink("https://elsewhereco.vercel.app/")],
+    links: [liveLink("https://elsewhereco.org/")],
     featured: true,
     customerPath: "business",
   },
