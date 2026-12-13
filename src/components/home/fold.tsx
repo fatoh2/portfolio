@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { chips, headline, labels, whatsappPrefill } from "@/content/home";
-import { locales, profile, type Locale } from "@/content/portfolio";
+import { locales, localizedPath, profile, type Locale } from "@/content/portfolio";
 import { answerLabelsFor, matcherFor, unknownAnswerFor } from "@/lib/home-answers";
 import type { HomeCard } from "@/lib/home-cards";
 import { BrandMonogram } from "../brand-monogram";
@@ -38,9 +38,9 @@ export function Fold({ locale, cards }: { locale: Locale; cards: HomeCard[] }) {
           <h1 id="fold-title">{headline[locale]}</h1>
           <div className="fold-actions">
             <TrackedAnchor
-              href={resume.href}
+              href={localizedPath(locale, resume.href)}
               className="home-button home-button-ink"
-              eventName="resume_download"
+              eventName="resume_open"
               eventData={{ placement: "first-screen", locale }}
             >
               {labels.openResume[locale]}

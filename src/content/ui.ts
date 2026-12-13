@@ -35,6 +35,7 @@ const dictionaries = {
     form: { name: "Name", reply: "Email or WhatsApp", company: "Company (optional)", category: "What do you need?", message: "Project context", product: "Launch a product", automation: "AI automation", reliability: "Platform reliability", unsure: "Not sure yet", placeholder: "What are you trying to launch, automate, or improve?", submit: "Send project brief", sending: "Sending…", success: "Brief sent. I’ll reply directly.", failed: "Delivery failed. Please send it on WhatsApp or by email instead.", invalid: "Check the highlighted fields and try again." },
     case: { back: "All work", problem: "Problem", audience: "Built for", role: "My role", capabilities: "What shipped", architecture: "System shape", evidence: "Evidence", stack: "Tools & interfaces", next: "Next honest step", contact: "Discuss a similar system", status: "Status", privateVisual: "Private system architecture", privateNote: "The source and customer data stay private. This view shows approved, anonymized system evidence." },
     footer: { line: "Independent product, AI, and DevOps engineering.", top: "Back to top" },
+    cv: { title: "CV", download: "Download PDF", englishNote: "" },
   },
   ar: {
     home: {
@@ -70,6 +71,11 @@ const dictionaries = {
     form: { name: "الاسم", reply: "البريد أو واتساب", company: "الشركة (اختياري)", category: "ماذا تحتاج؟", message: "سياق المشروع", product: "إطلاق منتج", automation: "أتمتة بالذكاء الاصطناعي", reliability: "موثوقية المنصة", unsure: "لست متأكداً بعد", placeholder: "ما الذي تريد إطلاقه أو أتمتته أو تحسينه؟", submit: "إرسال ملخص المشروع", sending: "جارٍ الإرسال…", success: "تم الإرسال. سأرد عليك مباشرة.", failed: "تعذر الإرسال. أرسله عبر واتساب أو البريد الإلكتروني بدلاً من ذلك.", invalid: "راجع الحقول وحاول مرة أخرى." },
     case: { back: "كل الأعمال", problem: "المشكلة", audience: "مبني من أجل", role: "دوري", capabilities: "ما تم بناؤه", architecture: "شكل النظام", evidence: "الأدلة", stack: "الأدوات والواجهات", next: "الخطوة الصادقة التالية", contact: "ناقش نظاماً مشابهاً", status: "الحالة", privateVisual: "هندسة نظام خاص", privateNote: "تبقى الشيفرة وبيانات العملاء خاصة. يعرض هذا القسم أدلة نظام معتمدة ومجهّلة." },
     footer: { line: "هندسة منتجات وذكاء اصطناعي وDevOps بشكل مستقل.", top: "إلى الأعلى" },
+    cv: {
+      title: "السيرة الذاتية",
+      download: "تنزيل PDF",
+      englishNote: "السيرة الذاتية مكتوبة بالإنجليزية.",
+    },
   },
   he: {
     home: {
@@ -105,6 +111,11 @@ const dictionaries = {
     form: { name: "שם", reply: "דוא״ל או WhatsApp", company: "חברה (אופציונלי)", category: "מה נדרש?", message: "הקשר הפרויקט", product: "השקת מוצר", automation: "אוטומציית AI", reliability: "אמינות פלטפורמה", unsure: "עדיין לא בטוח", placeholder: "מה תרצו להשיק, להפוך לאוטומטי או לשפר?", submit: "שליחת תקציר פרויקט", sending: "שולח…", success: "התקציר נשלח. אחזור אליכם ישירות.", failed: "השליחה נכשלה. שלחו את זה ב-WhatsApp או בדוא״ל במקום.", invalid: "בדקו את השדות ונסו שוב." },
     case: { back: "כל העבודות", problem: "הבעיה", audience: "נבנה עבור", role: "התפקיד שלי", capabilities: "מה נבנה", architecture: "מבנה המערכת", evidence: "ראיות", stack: "כלים וממשקים", next: "הצעד הכנה הבא", contact: "שיחה על מערכת דומה", status: "סטטוס", privateVisual: "ארכיטקטורת מערכת פרטית", privateNote: "הקוד ונתוני הלקוחות נשארים פרטיים. כאן מוצגות ראיות מערכת מאושרות ואנונימיות." },
     footer: { line: "הנדסת מוצר, AI ו-DevOps באופן עצמאי.", top: "חזרה למעלה" },
+    cv: {
+      title: "קורות חיים",
+      download: "הורדת PDF",
+      englishNote: "קורות החיים כתובים באנגלית.",
+    },
   },
 } as const;
 

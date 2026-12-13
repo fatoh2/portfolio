@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "brand:build": "node scripts/build-brand-assets.mjs",
+    "cv:build": "python scripts/generate_resume.py",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

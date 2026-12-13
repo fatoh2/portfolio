@@ -172,7 +172,7 @@ export const rules: HomeRule[] = [
       ar: ["سيرة ذاتية", "السيرة الذاتية", "سيرتك", "سي في", "خبرة", "خبرتك"],
       he: ["קורות חיים", "ניסיון", "רקע"],
     },
-    answer: tx("Here is the résumé, as a PDF.", "هذه السيرة الذاتية، ملف PDF.", "הנה קורות החיים, כקובץ PDF."),
+    answer: tx("Here is the résumé.", "إليك السيرة الذاتية.", "הנה קורות החיים."),
     items: null,
     source: "resume",
     link: "resume",

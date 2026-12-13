@@ -3,7 +3,7 @@
  * and the matcher the box receives as props. Server only: it reads the content files.
  */
 import { aliases, glossary, intentLabels, labels, rules, unknownAnswer, type AnswerIntent, type HomeRule } from "@/content/home";
-import { locales, profile, services, type Locale, type ProjectStatus } from "@/content/portfolio";
+import { locales, localizedPath, profile, services, type Locale, type ProjectStatus } from "@/content/portfolio";
 import { statusLabels } from "@/content/ui";
 import { patternSource, type Matcher } from "./home-ask";
 import { buildCards, toRef, type HomeCard, type HomeCardRef } from "./home-cards";
@@ -17,7 +17,7 @@ export type Answer = {
   heading: string;
   text: string;
   items: HomeCardRef[];
-  /** An in-page hash or the résumé address. */
+  /** An in-page hash or the CV page's address. */
   link: { href: string; label: string } | null;
   handoff: boolean;
   sourceLabel: string;
@@ -68,7 +68,7 @@ export function answersFor(locale: Locale): Answer[] {
     items: itemsFor(rule, cards),
     link: rule.link
       ? rule.link === "resume"
-        ? { href: resumeHref, label: glossary.sources.resume[locale] }
+        ? { href: localizedPath(locale, resumeHref), label: glossary.sources.resume[locale] }
         : { href: rule.link, label: glossary.sources[rule.source][locale] }
       : null,
     handoff: Boolean(rule.whatsappPrefill),

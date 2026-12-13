@@ -106,6 +106,9 @@ export const localizedPath = (locale: Locale, path = "/") => {
   return locale === "en" ? normalized || "/" : `/${locale}${normalized}`;
 };
 
+/** The one CV file. Its old _One_Page and _Full addresses redirect here (next.config.ts). */
+export const cvPdfPath = "/Fathallah_Haj_DevOps_CV_2026.pdf";
+
 export const profile: Profile = {
   name: "Fathallah Haj",
   role: tx(
@@ -147,7 +150,7 @@ export const profile: Profile = {
     },
     {
       label: tx("Resume", "السيرة الذاتية", "קורות חיים"),
-      href: "/Fathallah_Haj_DevOps_CV_2026.pdf",
+      href: "/cv",
       kind: "resume",
     },
     {

@@ -107,3 +107,16 @@ describe("the zoom through the ف", () => {
     expect(portal.querySelectorAll("[data-portal-media] .scene-device")).toHaveLength(4);
   });
 });
+
+describe("the résumé links", () => {
+  it.each(locales)("open the CV page in the visitor's language in %s", (locale) => {
+    const cvPage = localizedPath(locale, "/cv");
+    const after = page(locale);
+    expect(after.querySelector(".fold-actions a")?.getAttribute("href")).toBe(cvPage);
+    const footer = [...after.querySelectorAll("footer.site-footer .footer-links a")].map((a) => a.getAttribute("href")!);
+    expect(footer).toContain(cvPage);
+    expect(footer.filter((href) => href.includes("github.com") || href.includes("linkedin.com")).every((href) => href.startsWith("https://"))).toBe(true);
+    expect(footer.filter((href) => href.startsWith("https://"))).toHaveLength(2);
+    expect(answersFor(locale).find((answer) => answer.intent === "resume")?.link?.href).toBe(cvPage);
+  });
+});
