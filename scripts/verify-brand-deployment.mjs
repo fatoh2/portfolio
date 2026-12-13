@@ -20,7 +20,9 @@ for (const route of routes) {
   const dom = new JSDOM(await response.text());
   const document = dom.window.document;
   const image = document.querySelector(".brand-link img.brand-mark");
-  assert.equal(image?.getAttribute("src"), "/brand/fh-monogram-acid.svg", `Missing logo: ${route}`);
+  // Vercel appends ?dpl=<deployment> to asset URLs, so compare the path only.
+  const logo = image && new URL(image.getAttribute("src"), origin).pathname;
+  assert.equal(logo, "/brand/fh-monogram-acid.svg", `Missing logo: ${route}`);
   const links = [...document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]')];
   const paths = links.map((link) => new URL(link.getAttribute("href"), origin).pathname);
   for (const path of ["/favicon.ico", "/icon.svg", "/apple-icon.png"]) {
@@ -41,8 +43,11 @@ for (const asset of assets) {
   assert.ok(source, `Unexpected icon path: ${url.pathname}`);
   const response = await fetch(url);
   assert.equal(response.status, 200, `Asset failed: ${asset}`);
-  const actual = Buffer.from(await response.arrayBuffer());
-  const expected = await readFile(new URL(source, import.meta.url));
+  // A Windows checkout (core.autocrlf) adds \r to the SVG's lines: Vercel serves git's LF bytes and a
+  // local server serves the checkout's, so line endings are ignored on both sides.
+  const lf = (bytes) => (source.endsWith(".svg") ? Buffer.from(bytes.toString("utf8").replaceAll("\r\n", "\n")) : bytes);
+  const actual = lf(Buffer.from(await response.arrayBuffer()));
+  const expected = lf(await readFile(new URL(source, import.meta.url)));
   assert.ok(actual.equals(expected), `Deployed bytes differ: ${asset}`);
   const type = response.headers.get("content-type") || "";
   assert.match(type, /image\//, `Wrong content type: ${asset}`);
