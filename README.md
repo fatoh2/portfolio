@@ -31,6 +31,22 @@ npm run lint
 npm run build
 ```
 
+## Updating the CV
+
+The CV text lives in one file, `src/content/cv.json`. The `/cv` page reads it directly; the PDF at
+`public/Fathallah_Haj_DevOps_CV_2026.pdf` is built from it on your machine and committed.
+
+1. Edit `src/content/cv.json`.
+2. Run `npm run cv:build`. It needs Python 3 with reportlab (`pip install reportlab==5.0.1`). It
+   refuses to write a PDF that runs past one page.
+3. Run `npm test`. A test fails with "Run: npm run cv:build" if the PDF was built from an older
+   `cv.json`.
+4. Commit `cv.json` and the PDF together.
+
+Every rebuild changes the PDF's bytes, because it records the build time, so commit the PDF only
+when `cv.json` changed. The old `_One_Page` and `_Full` PDF addresses redirect permanently to the
+kept file (`next.config.ts`).
+
 ## Content boundaries
 
 Public repository links are included only for public source. Private product code, administration surfaces, credentials, customer data, and sensitive systems are intentionally excluded. Case studies do not claim employers, customers, scale, revenue, or outcomes that are not supported by the referenced evidence.

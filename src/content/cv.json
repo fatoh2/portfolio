@@ -1,0 +1,94 @@
+{
+  "name": "Fathallah Haj",
+  "tagline": "DevOps Engineer | Kubernetes, Terraform, GitOps, Observability, CI/CD",
+  "contacts": [
+    {
+      "label": "fatoh.haj@gmail.com",
+      "href": "mailto:fatoh.haj@gmail.com"
+    },
+    {
+      "label": "fhaj.dev",
+      "href": "https://fhaj.dev"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://linkedin.com/in/fathallah-haj-a59258123/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/fatoh2"
+    }
+  ],
+  "location": "Israel time zone",
+  "headings": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "skills": "Skills",
+    "education": "Education and Languages"
+  },
+  "summary": "DevOps Engineer with 5+ years of experience building and operating Kubernetes platforms, Terraform/Ansible automation, GitOps delivery, CI/CD workflows, and observability systems across production operations.",
+  "experience": [
+    {
+      "title": "DevOps Engineer",
+      "company": "KLA",
+      "period": "2023-Present",
+      "bullets": [
+        "Built a multi-node Kubernetes platform on VMware vSphere with networking, storage, scaling, and Linux/Windows workloads.",
+        "Automated infrastructure with Terraform and Ansible; supported Docker image build, deployment, and runtime workflows.",
+        "Implemented Jenkins CI/CD pipelines and used Git/GitHub branching, review, and version-control workflows.",
+        "Migrated developer environments from Windows to Linux; built a Python Ubuntu installer and Debian/Ubuntu packages.",
+        "Supported Kubernetes networking, load balancing, service communication, production troubleshooting, and reliability.",
+        "Applied infrastructure/CI/CD security practices and used AI tools/APIs for automation and scripting workflows."
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Dynamic Yield",
+      "period": "2021-2023",
+      "bullets": [
+        "Managed AWS production infrastructure across Linux environments and maintained Kubernetes clusters using Helm.",
+        "Implemented ArgoCD GitOps workflows and Jenkins/GitHub Actions pipelines for application and infrastructure delivery.",
+        "Operated Prometheus, Grafana, and ELK observability while supporting incident investigation and reliability workflows.",
+        "Automated operational workflows using Bash, Python, Go, Terraform, and CloudFormation."
+      ]
+    },
+    {
+      "title": "NOC Tech Lead",
+      "company": "Dynamic Yield",
+      "period": "2018-2021",
+      "bullets": [
+        "Developed internal monitoring and automation tools to improve production visibility and incident response.",
+        "Monitored production systems using Graphite, Nagios, and ELK; authored playbooks and supported team onboarding."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Cloud / Platforms",
+      "items": "AWS, VMware vSphere, GKE, Hetzner, Linux, Windows"
+    },
+    {
+      "label": "Infrastructure / GitOps",
+      "items": "Kubernetes, Terraform, CloudFormation, Ansible, ArgoCD, Helm"
+    },
+    {
+      "label": "CI/CD",
+      "items": "Jenkins, GitHub Actions, Git, release automation, package distribution"
+    },
+    {
+      "label": "Observability / Reliability",
+      "items": "Prometheus, Grafana, ELK, Graphite, Nagios, runbooks, incident response"
+    },
+    {
+      "label": "Languages",
+      "items": "Python, Bash, Go, PowerShell"
+    }
+  ],
+  "education": "B.Sc. Electrical Engineering and Computer Science - Tel Aviv University",
+  "languages": [
+    "Arabic: Native",
+    "Hebrew: Fluent",
+    "English: Fluent"
+  ],
+  "pdfFooter": "Fathallah Haj | fhaj.dev"
+}

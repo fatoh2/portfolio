@@ -4,7 +4,9 @@ import { languageAlternates, siteUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = ["/", ...projects.map((project) => `/work/${project.slug}`)];
-  return paths.flatMap((path) =>
+  // The CV is one English text at three addresses, so only /cv is listed, with no alternates.
+  const cv = { url: `${siteUrl}/cv`, lastModified: new Date(), changeFrequency: "yearly" as const, priority: 0.8 };
+  return [...paths.flatMap((path) =>
     locales.map((locale) => ({
       url: `${siteUrl}${localizedPath(locale, path)}`,
       lastModified: new Date(),
@@ -19,5 +21,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ),
       },
     })),
-  );
+  ), cv];
 }
